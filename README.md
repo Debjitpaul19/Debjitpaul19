@@ -11,11 +11,12 @@
 ## 👨‍💻 About Me
 
 - 🎓 Pursuing **B.Tech in Computer Science & Engineering (AI)** at UEM Kolkata.
+- 📅 Expected Graduation: 2029.
 - 🤖 Interested in **Artificial Intelligence, Machine Learning, Generative AI and LLMs**.
 - 🐍 Working with Python and exploring practical applications of Machine Learning.
 - 🚀 Building projects that solve real-world problems.
 - 🌱 Currently strengthening my foundations in Machine Learning, Data Science and AI.
-- 💼 Open to **AI/ML, Python and Generative AI internship opportunities**.
+- 💼 Actively seeking AI/ML, Python and Generative AI internship opportunities..
 - 📍 Based in India.
 
 ---
@@ -106,8 +107,7 @@ A personal website showcasing my academic journey, technical interests, projects
 ---
 
 ## 📫 Connect With Me
-
-<p align="left">
+<p align="center">
   <a href="https://www.linkedin.com/in/debjit-paul-8628a931b/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
@@ -117,6 +117,9 @@ A personal website showcasing my academic journey, technical interests, projects
   <a href="https://github.com/Debjitpaul19">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
+  <a href="https://debjitpaul19.github.io/debjit-portfolio/" target="_blank">
+  <img src="https://img.shields.io/badge/Portfolio-Visit_My_Website-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
 </p>
 
 ---
